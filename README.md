@@ -38,3 +38,24 @@ npm install
 ├── index.html
 └── vite.config.js
 ```
+
+## Deploy
+
+Situs ini di-deploy ke GitHub Pages di https://gawalabs.github.io lewat GitHub Actions (`.github/workflows/deploy.yml`).
+
+### Setup sekali saja
+
+1. Buka repo di GitHub → **Settings** → **Pages**.
+2. Pada **Build and deployment → Source**, pilih **GitHub Actions**.
+
+### Deploy otomatis
+
+Setiap `git push` ke branch `main` akan menjalankan workflow: `npm ci` → `npm run build` → publish folder `dist/` ke GitHub Pages. Progres bisa dilihat di tab **Actions**.
+
+```bash
+git add -A
+git commit -m "Update konten"
+git push origin main
+```
+
+Workflow juga bisa dijalankan manual dari tab **Actions** → **Deploy to GitHub Pages** → **Run workflow**.
