@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-coral-50: #fff1f2;
+  --color-coral-100: #ffe0e3;
+  --color-coral-400: #ff7a86;
+  --color-coral-500: #ff5a6a;
+  --color-coral-600: #f03e52;
+  --color-fur-100: #fbeedd;
+  --color-fur-300: #eec08a;
+  --color-fur-500: #d9964f;
+  --color-bark-700: #5b3a22;
+  --color-bark-900: #2b1a10;
+  --color-cream: #fffaf5;
+}
+
+html { scroll-behavior: smooth; }
+body { @apply bg-cream text-bark-900 font-sans antialiased; }
