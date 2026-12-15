@@ -59,3 +59,9 @@ git push origin main
 ```
 
 Workflow juga bisa dijalankan manual dari tab **Actions** → **Deploy to GitHub Pages** → **Run workflow**.
+
+### Troubleshooting
+
+- **Halaman kosong (putih)**: pastikan **Settings → Pages → Source** adalah **GitHub Actions**, bukan *Deploy from a branch*. Jika memakai branch, yang tersaji adalah `index.html` sumber (memuat `/src/main.jsx`) sehingga tidak tampil. Setelah mengubah source, jalankan ulang workflow dari tab **Actions**.
+- **Perubahan belum muncul**: GitHub Pages men-cache sekitar 10 menit. Lakukan hard refresh dengan `Ctrl+Shift+R`.
+- **Cek hasil deploy**: buka view-source situs; script harus berupa `/assets/index-*.js`, bukan `/src/main.jsx`.
